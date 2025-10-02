@@ -1,19 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&display=swap');
 
-*{
+* {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
     font-family: "assistant", sans-serif;
 }
 
-p{
+p {
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 100;
     font-style: italic;
 }
 
-main{
+main {
 
     width: 100vw;
     height: 100vh;
@@ -22,7 +22,7 @@ main{
     align-items: center;
 }
 
-.cadastro-rh{
+.cadastro-rh {
 
     width: 1400px;
     height: 842px;
@@ -33,7 +33,7 @@ main{
     position: relative;
 }
 
-.content-img{
+.content-img {
 
     width: 840px;
     height: 760px;
@@ -42,7 +42,7 @@ main{
 
 }
 
-.content-info{
+.content-info {
 
     width: 38%;
     height: 760px;
@@ -51,10 +51,30 @@ main{
     align-items: flex-end;
     justify-content: center;
     flex-direction: column;
-    gap:35px;
+    gap: 35px;
     position: absolute;
     right: 25px;
     padding-right: 5px;
 
+
+}
+
+.content-info__title {
+
+    color: red;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 70px;
+
+}
+
+.content-info__text {
+
+    color: black;
+    font-size: 48px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
 
 }
