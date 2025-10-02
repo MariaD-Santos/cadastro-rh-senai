@@ -1,0 +1,16 @@
+{
+  "name": "cadastro-rh-senai",
+  "version": "1.0.0",
+  "description": "replicação do aviso interno do SENAI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cadastro",
+    "rh",
+    "senai"
+  ],
+  "author": "MariaD-Santos",
+  "license": "ISC"
+}
